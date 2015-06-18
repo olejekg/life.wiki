@@ -1,5 +1,5 @@
 # Welcome to the life wiki!
-<!doctype html>
+`<!doctype html>
 <html>
     <head>
         <title>Life</title>
@@ -310,4 +310,4 @@ setInterval(stage, 300);
 
         </script>
     </body>
-</html>
+</html>`
